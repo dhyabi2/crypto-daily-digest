@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T17:30:03.702241+08:00",
+  "summary": "# 每日彙整報告\n\n## 📰 今日重點摘要\n1. Hylo 提供 10% 獎金以追回 986 萬美元的 Solana 盜竊資金，展示了加密市場的安全挑戰。\n2. 比特幣 ETF 終止六週資金外流，儘管出現短期損失，但仍錄得 5.71 億美元流入，顯示市場對比特幣的信心。\n3. 澳洲加密應用 Bamboo 凍結提款，客戶資金高達 1,850 萬美元陷入僵局，凸顯了平台風險。\n4. 比特幣價格再次反彈接近 48,000 美元，結束九週的下滑趨勢，可能為市場帶來回暖信號。\n5. Coinbase CEO 阿姆斯特朗預測，加密貨幣將成為人工智慧的首選貨幣，顯示未來趨勢。\n\n## 📊 市場概況\n今日加密貨幣市場氛圍仍然偏向悲觀，主流幣種普遍顯示出下行趨勢。比特幣（BTC）價格為 48,227 美元，雖然出現小幅反彈，但整體仍處於低迷狀態。以太坊（ETH）和幣安幣（BNB）也未能擺脫下行壓力，分別報價 1,485.75 美元和 452.93 美元。Solana（SOL）和瑞波幣（XRP）同樣面臨類似挑戰，顯示出市場對風險資產的謹慎態度。\n\n## 🔍 技術分析解讀\n從技術指標來看，比特幣的相對強弱指數（RSI）為 33.6，顯示出超賣狀態，且均線顯示空頭信號；以太坊的 RSI 也為 37.82，同樣處於空頭格局。Solana 和幣安幣的情況類似，均線指標表明市場仍有進一步下行的風險。整體來看，主流幣的短期反彈可能受限，投資者需謹慎操作。\n\n## 😱 市場情緒\n目前的恐懼貪婪指數為 7，顯示出極度恐懼的市場情緒，這反映了投資者對市場的高度不安與擔憂。社群情緒普遍悲觀，許多投資者對未來走勢持保守態度，對於近期的價格波動感到焦慮，這可能會進一步抑制市場活躍度。\n\n## ⚠️ 風險提醒\n隨著市場情緒的持續低迷，加密貨幣市場面臨的風險仍然較高。特別是許多平台出現資金凍結及黑客攻擊事件，投資者需特別注意資金安全。此外，由於市場情緒極度恐懼，短期內可能出現劇烈波動，建議投資者謹慎評估風險，避免過度投資。\n\n## 🎯 今日觀察重點\n今日需密切關注比特幣和以太坊的價格走勢，特別是是否能穩定在當前支撐位之上。投資者也應留意 Hylo 和 Bamboo 等平台的後續動態，了解其對整體市場的影響。此外，關注市場對於比特幣 ETF 的反應，可能進一步影響資金流向及市場情緒。",
+  "news": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-13T07:07:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Hylo offers 10% bounty to recover funds after $9.86M Solana exploit\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg\" /></p><p>The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.</p>",
+      "title_zh": "Hylo 提供 10% 獎金以追回 986 萬美元的 Solana 盜竊資金",
+      "summary_zh": "Hylo 宣布將提供 10% 獎金，旨在追回因 Solana 盜竊事件損失的 986 萬美元資金。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+      "published": "2026-12-12T21:12:07+00:00",
+      "summary": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
+      "title_zh": "比特幣密碼學家表示，轉向新簽名密碼學「必須是比特幣的首要任務」",
+      "summary_zh": "一位比特幣密碼學家強調，更新簽名技術對於比特幣的安全性至關重要，應成為首要任務。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "published": "2026-12-12T19:01:02+00:00",
+      "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
+      "title_zh": "比特幣 ETF 終止六週資金外流，儘管週五出現損失，仍有 5.71 億美元流入",
+      "summary_zh": "儘管市場波動，比特幣 ETF 本週迎來 5.71 億美元的資金流入，結束了連續六週的資金外流。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "published": "2026-12-12T18:55:27+00:00",
+      "summary": "",
+      "title_zh": "比特幣質押先驅 Babylon 在 Kraken 退出後，存款暴跌 92%",
+      "summary_zh": "隨著 Kraken 退出市場，比特幣質押平台 Babylon 的存款在短短 17 天內驟減 92%。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "published": "2026-12-12T17:43:48+00:00",
+      "summary": "",
+      "title_zh": "一名比特幣礦工因轉帳錯誤獲得 110 萬美元的錯位 BTC",
+      "summary_zh": "由於轉帳錯誤，一名比特幣礦工意外獲得 110 萬美元的錯位比特幣。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "published": "2026-12-12T17:16:39+00:00",
+      "summary": "",
+      "title_zh": "DeFi 協議在黑客攻擊中收取 268 萬美元費用，卻損失 990 萬美元存款",
+      "summary_zh": "儘管 DeFi 協議收取了 268 萬美元的手續費，卻因黑客攻擊損失了 990 萬美元的存款。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+      "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "published": "2026-12-12T16:55:48+00:00",
+      "summary": "",
+      "title_zh": "澳洲加密應用 Bamboo 凍結提款，1,850 萬美元客戶資金陷入僵局",
+      "summary_zh": "澳洲加密貨幣應用 Bamboo 宣布凍結提款，導致 1,850 萬美元的客戶資金無法提取。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+      "published": "2026-12-12T16:12:33+00:00",
+      "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
+      "title_zh": "「gg no re」：黑客在 12 秒內從 Solana 協議 Hylo 獲得 520 萬美元",
+      "summary_zh": "一名黑客在短短 12 秒內成功從 Solana 協議 Hylo 中竊取 520 萬美元。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "published": "2026-12-12T15:01:03+00:00",
+      "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+      "title_zh": "人工智慧如何在加密代碼和密碼學中尋找漏洞",
+      "summary_zh": "人工智慧技術正在被應用於檢測加密代碼中的漏洞，提升安全性。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "A 'Darwinian market' is coming, and Fed is the reason",
+      "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+      "published": "2026-12-12T15:00:00+00:00",
+      "summary": "",
+      "title_zh": "一個「達爾文市場」即將來臨，而美聯儲是原因",
+      "summary_zh": "專家預測，隨著市場競爭加劇，一個「達爾文市場」將出現，而美聯儲的政策是主要推動力。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "published": "2026-12-12T13:38:00+00:00",
+      "summary": "",
+      "title_zh": "比特幣反彈接近48,000美元，將結束九週下滑",
+      "summary_zh": "比特幣價格回升，接近48,000美元，可能結束連續九週的下跌趨勢。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-12T13:19:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
+      "title_zh": "今天加密貨幣市場發生了什麼",
+      "summary_zh": "今日加密貨幣市場動態匯總，涵蓋主要事件和價格變化。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-12T12:02:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase chief Armstrong says crypto will become preferred currency of AI\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg\" /></p><p>Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.</p>",
+      "title_zh": "Coinbase首席執行官阿姆斯特朗表示，加密貨幣將成為AI的首選貨幣",
+      "summary_zh": "Coinbase的首席執行官預測，隨著人工智慧的發展，加密貨幣將成為主要的交易貨幣。"
+    }
+  ],
+  "market": [
+    {
+      "symbol": "BTC",
+      "current_price": 48227,
+      "price_change_24h": 1.26373,
+      "volume_24h": 16666917301,
+      "high_30d": 68313.709026,
+      "low_30d": 43042.385841,
+      "rsi": 33.6,
+      "sma7": 47832.257118,
+      "sma20": 53020.32404,
+      "ema12": 49621.929599,
+      "ema26": 53889.285911,
+      "signal": "均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-13T09:27:57.000Z",
+        "fetched_at": "2026-12-13T17:28:53.160628+08:00"
+      }
+    },
+    {
+      "symbol": "ETH",
+      "current_price": 1485.75,
+      "price_change_24h": 1.52054,
+      "volume_24h": 5481894386,
+      "high_30d": 1932.28398,
+      "low_30d": 1328.512179,
+      "rsi": 37.82,
+      "sma7": 1460.536828,
+      "sma20": 1549.983476,
+      "ema12": 1494.319328,
+      "ema26": 1580.672598,
+      "signal": "均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-13T09:27:57.000Z",
+        "fetched_at": "2026-12-13T17:28:53.160628+08:00"
+      }
+    },
+    {
+      "symbol": "SOL",
+      "current_price": 57.93,
+      "price_change_24h": 0.41249,
+      "volume_24h": 1706169742,
+      "high_30d": 78.256559,
+      "low_30d": 56.574524,
+      "rsi": 34.25,
+      "sma7": 58.784611,
+      "sma20": 64.761419,
+      "ema12": 60.86786,
+      "ema26": 65.105763,
+      "signal": "均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-13T09:27:57.000Z",
+        "fetched_at": "2026-12-13T17:28:53.160628+08:00"
+      }
+    },
+    {
+      "symbol": "BNB",
+      "current_price": 452.93,
+      "price_change_24h": 0.73498,
+      "volume_24h": 326201766,
+      "high_30d": 630.696258,
+      "low_30d": 424.764019,
+      "rsi": 31.44,
+      "sma7": 449.060672,
+      "sma20": 498.441078,
+      "ema12": 467.845556,
+      "ema26": 504.942358,
+      "signal": "均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-13T09:27:57.000Z",
+        "fetched_at": "2026-12-13T17:28:53.160628+08:00"
+      }
+    },
+    {
+      "symbol": "XRP",
+      "current_price": 0.786791,
+      "price_change_24h": 0.95285,
+      "volume_24h": 685515690,
+      "high_30d": 1.011104,
+      "low_30d": 0.734402,
+      "rsi": 35.53,
+      "sma7": 0.787224,
+      "sma20": 0.852305,
+      "ema12": 0.807984,
+      "ema26": 0.857085,
+      "signal": "均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-13T09:27:57.000Z",
+        "fetched_at": "2026-12-13T17:28:53.160628+08:00"
+      }
+    }
+  ],
+  "signals": {
+    "date": "2026-12-13",
+    "fear_greed": {
+      "value": 7,
+      "classification": "Extreme Fear",
+      "timestamp": "2026-12-13T00:00:00+00:00",
+      "history": [
+        {
+          "value": 7,
+          "classification": "Extreme Fear",
+          "date": "2026-12-13"
+        },
+        {
+          "value": 7,
+          "classification": "Extreme Fear",
+          "date": "2026-12-12"
+        },
+        {
+          "value": 5,
+          "classification": "Extreme Fear",
+          "date": "2026-12-11"
+        },
+        {
+          "value": 5,
+          "classification": "Extreme Fear",
+          "date": "2026-12-10"
+        },
+        {
+          "value": 5,
+          "classification": "Extreme Fear",
+          "date": "2026-12-09"
+        },
+        {
+          "value": 7,
+          "classification": "Extreme Fear",
+          "date": "2026-12-08"
+        },
+        {
+          "value": 6,
+          "classification": "Extreme Fear",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    "reddit_sentiment": {},
+    "onchain": {},
+    "data_quality": {
+      "fear_greed": {
+        "source": "Alternative.me",
+        "status": "available",
+        "observed_at": "2026-12-13T00:00:00+00:00",
+        "fetched_at": "2026-12-13T17:29:54.020114+08:00"
+      },
+      "reddit_sentiment": {
+        "source": "Reddit",
+        "status": "missing",
+        "observed_at": null,
+        "fetched_at": null
+      },
+      "onchain": {
+        "source": "CoinGecko",
+        "status": "missing",
+        "observed_at": null,
+        "fetched_at": null
+      }
+    }
+  }
+}
