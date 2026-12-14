@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T17:54:21.845089+08:00",
+  "summary": "# 每日彙整報告\n\n## 📰 今日重點摘要\n1. 加密貨幣應用Bamboo因自願管理暫停提款，用戶資金面臨1840萬美元風險。\n2. 比特幣在過去一週結束了連續九週的下跌，漲幅接近3%。\n3. 韓國Kbank與SBI控股合作建立穩定幣匯款系統，顯示對區塊鏈技術的持續探索。\n4. 恐懼貪婪指數降至6，顯示市場情緒極度恐懼。\n5. 分析師指出比特幣的強制拋售已結束，市場可能出現穩定。\n\n## 📊 市場概況\n今日加密貨幣市場整體氛圍依然偏向悲觀，主流幣種普遍出現下跌。比特幣價格報46821美元，24小時內下跌近2.94%，以太坊也下跌約1.79%至1460.74美元。其他幣種如SOL、BNB和XRP同樣面臨下行壓力，顯示出市場整體的疲弱情況。\n\n## 🔍 技術分析解讀\n技術指標顯示，主要幣種如比特幣、以太坊和BNB等均處於均線空頭狀態，且相對強弱指標（RSI）均低於40，暗示市場仍然弱勢，短期內可能面臨更多賣壓。特別是比特幣的RSI僅為32.46，顯示出超賣的情況，但反彈的動能尚未明顯。\n\n## 😱 市場情緒\n恐懼貪婪指數目前處於6，顯示市場情緒極度恐懼。這種情況通常預示著市場可能存在反彈的潛力，但在相對低迷的市場環境中，投資者應保持謹慎，避免情緒化操作。\n\n## ⚠️ 風險提醒\n目前市場面臨多重風險，包括Bamboo事件可能引發的用戶信心危機，以及比特幣和其他主流幣的持續下滑。投資者應特別注意市場的波動性和潛在的流動性風險，建議在操作上保持謹慎。\n\n## 🎯 今日觀察重點\n今日市場的觀察重點包括比特幣是否能夠在結束九週跌勢後持穩，特別是關於其強制拋售的分析結果。此外，關注Bamboo事件對市場情緒的影響，以及韓國穩定幣匯款系統的進一步發展情況，這可能對區塊鏈技術的應用前景產生重大影響。",
+  "news": [
+    {
+      "source": "CoinDesk",
+      "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
+      "link": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
+      "published": "2026-12-14T09:14:58+00:00",
+      "summary": "",
+      "title_zh": "AI晶片支持的債務攀升至2320億美元，科技股暴跌",
+      "summary_zh": "隨著科技股下滑，AI晶片相關的債務達到2320億美元，顯示市場的不穩定性。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
+      "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+      "published": "2026-12-14T08:18:02+00:00",
+      "summary": "Bamboo entered voluntary administration as it faces liquidity pressure from the insolvency of a service provider and a market downturn.",
+      "title_zh": "加密貨幣應用Bamboo在自願管理後暫停提款；用戶資金面臨1840萬美元風險",
+      "summary_zh": "Bamboo因自願管理而停止提款，約1840萬美元的用戶資金受到威脅。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+      "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-14T08:13:59+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Worst December in 13 years? Three things to know in Bitcoin this week\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SPW0BH4VEQKEHM4MMDRJRS/hi-china-bitcoins-1280x853.webp\" /></p><p>Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.</p>",
+      "title_zh": "13年來最糟的12月？本週比特幣的三件事",
+      "summary_zh": "本週比特幣市場面臨挑戰，可能成為13年來最糟糕的12月，需關注三大要點。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
+      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
+      "published": "2026-12-14T07:54:15+00:00",
+      "summary": "",
+      "title_zh": "比特幣區塊打包11423筆交易，為2015年以來最多，但僅產生80美元手續費",
+      "summary_zh": "儘管比特幣區塊交易量創新高，但手續費卻僅有80美元，顯示市場活躍度不足。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+      "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-14T07:36:02+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin ETFs draw $571M in first weekly inflows in seven weeks\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SNMB5YVF5RDY8PGH6CXG0Y/huge-bitcoin-walks-the-city.jpg\" /></p><p>US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.</p>",
+      "title_zh": "比特幣ETF在七週內首次週流入達5.71億美元",
+      "summary_zh": "比特幣ETF在最近一週吸引了5.71億美元的資金流入，顯示投資者信心回升。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+      "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+      "published": "2026-12-14T07:26:27+00:00",
+      "summary": "Through the partnership, Kbank aims to cut overseas remittance times from several days to seconds or minutes while lowering fees.",
+      "title_zh": "韓國Kbank與SBI控股合作建立穩定幣匯款系統：報導",
+      "summary_zh": "Kbank與SBI控股聯手推出穩定幣匯款系統，旨在提升數位金融服務。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
+      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
+      "published": "2026-12-14T06:29:54+00:00",
+      "summary": "",
+      "title_zh": "分析師表示比特幣的強制拋售已結束，曾預測從126,000美元崩盤",
+      "summary_zh": "一位曾預測比特幣崩盤的分析師指出，市場的強制拋售已經結束。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-14T05:54:37+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
+      "title_zh": "今天加密貨幣市場發生了什麼",
+      "summary_zh": "今天的加密貨幣市場動態包括多項重要事件，影響投資者情緒。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+      "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+      "published": "2026-12-14T05:16:13+00:00",
+      "summary": "",
+      "title_zh": "比特幣的'SHRINCS'量子計劃可能實際上縮小錢包安全性，一位加密CEO警告",
+      "summary_zh": "一位加密貨幣CEO警告，SHRINCS計劃可能會降低比特幣錢包的安全性。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+      "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+      "published": "2026-12-14T04:34:37+00:00",
+      "summary": "The bitcoin OG received 3,901 BTC when the stack was valued at about $35.77 million in 2020., according to onchain data.",
+      "title_zh": "比特幣OG錢包在六年沉寂後轉移價值1.86億美元的BTC",
+      "summary_zh": "一個沉寂六年的比特幣OG錢包最近轉移了價值1.86億美元的比特幣，引發市場關注。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+      "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-14T02:25:13+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration.jpg\" /></p><p>Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.</p>",
+      "title_zh": "比特幣持有者在一周內將300億美元轉出量子脆弱地址",
+      "summary_zh": "為了防範量子計算的威脅，比特幣持有者迅速轉移資金，顯示出市場對安全性的高度關注。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+      "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-14T00:02:43+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin snaps 9-week losing streak with nearly 3% gain\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RS9Y0FQVP5B4T3PRP2V3CE/hi-btc-price-recovery-is-slower-than-expected.jpg\" /></p><p>The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.</p>",
+      "title_zh": "比特幣結束9週連續下跌，漲幅接近3%",
+      "summary_zh": "比特幣在經歷長期下跌後，終於迎來反彈，市場情緒有所改善。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-13T23:16:27+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960.png\" /></p><p>Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.</p>",
+      "title_zh": "Vitalik表示「不出售」，老牌比特幣開發者支持緊急分叉和P-521：持幣者摘要",
+      "summary_zh": "以太坊創始人Vitalik不打算出售其持有的比特幣，並支持進行重要的技術更新。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+      "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+      "published": "2026-12-13T19:49:19+00:00",
+      "summary": "Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.",
+      "title_zh": "Saylor暗示將再次購買比特幣，Strategy的STRC回購本季度超過20億美元",
+      "summary_zh": "MicroStrategy的CEO Saylor可能會再次增持比特幣，顯示出對市場的信心。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+      "published": "2026-12-13T19:30:00+00:00",
+      "summary": "",
+      "title_zh": "Kalshi請求最高法院暫不介入：加密貨幣狀況",
+      "summary_zh": "Kalshi希望最高法院在加密貨幣相關案件中保持距離，以便更好地應對市場變化。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "published": "2026-12-13T17:56:09+00:00",
+      "summary": "",
+      "title_zh": "基於區塊鏈的銀行N3XT押注全儲備銀行，因AI威脅加速銀行擠兌",
+      "summary_zh": "N3XT銀行採取全儲備模式，以應對AI可能引發的銀行擠兌風險。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+      "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "published": "2026-12-13T17:32:11+00:00",
+      "summary": "",
+      "title_zh": "比特幣安全問題引發華爾街對代幣化股票的質疑",
+      "summary_zh": "比特幣的安全性問題使得華爾街對代幣化股票的未來產生疑慮。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+      "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+      "published": "2026-12-13T17:01:42+00:00",
+      "summary": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
+      "title_zh": "受制裁的俄羅斯公司A7在100億美元計劃中將莫斯科現金兌換為Tether的USDT：FT",
+      "summary_zh": "俄羅斯公司A7利用Tether進行大規模資金轉移，顯示出加密貨幣在制裁下的應用。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+      "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+      "published": "2026-12-13T15:31:17+00:00",
+      "summary": "",
+      "title_zh": "稀有比特幣收藏品在量子辯論中與3000萬美元轉移相關",
+      "summary_zh": "在量子計算的討論中，稀有比特幣收藏品的交易額達到3000萬美元，顯示其價值。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+      "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+      "published": "2026-12-13T15:29:42+00:00",
+      "summary": "",
+      "title_zh": "以太坊的25天質押等待從進入轉為退出",
+      "summary_zh": "以太坊的質押模式發生變化，投資者的焦點從進入市場轉向退出流動性。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "published": "2026-12-13T15:01:03+00:00",
+      "summary": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+      "title_zh": "什麼是基於哈希的簽名？加密貨幣的基本量子解決方案",
+      "summary_zh": "基於哈希的簽名技術被視為應對量子計算威脅的有效方法，重回加密貨幣的基本原則。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+      "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-13T12:15:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Sports betting reportedly linked to increases in US bankruptcy, suicide\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg\" /></p><p>“For the average citizen, online sports betting is inescapable,” the report said.</p>",
+      "title_zh": "體育博彩報導與美國破產、自殺增加相關",
+      "summary_zh": "研究顯示，體育博彩的興起可能與美國的破產和自殺率上升有直接關聯。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-13T10:11:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Australian PM to discuss wave of cyberattacks with AI chiefs at G-20\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg\" /></p><p>Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026. </p>",
+      "title_zh": "澳大利亞總理將在G-20會議上與AI領袖討論網絡攻擊潮",
+      "summary_zh": "澳大利亞總理計劃在G-20峰會上與人工智慧專家討論近期的網絡攻擊問題。"
+    }
+  ],
+  "market": [
+    {
+      "symbol": "BTC",
+      "current_price": 46821,
+      "price_change_24h": -2.9404,
+      "volume_24h": 19115498415,
+      "high_30d": 65305.281007,
+      "low_30d": 43042.385841,
+      "rsi": 32.46,
+      "sma7": 47654.877868,
+      "sma20": 52341.197418,
+      "ema12": 49083.473613,
+      "ema26": 52935.630883,
+      "signal": "均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-14T09:52:50.000Z",
+        "fetched_at": "2026-12-14T17:53:12.926474+08:00"
+      }
+    },
+    {
+      "symbol": "ETH",
+      "current_price": 1460.74,
+      "price_change_24h": -1.7884,
+      "volume_24h": 7476053893,
+      "high_30d": 1834.526195,
+      "low_30d": 1328.512179,
+      "rsi": 38.72,
+      "sma7": 1460.554765,
+      "sma20": 1538.265636,
+      "ema12": 1485.991646,
+      "ema26": 1555.536129,
+      "signal": "均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-14T09:52:50.000Z",
+        "fetched_at": "2026-12-14T17:53:12.926474+08:00"
+      }
+    },
+    {
+      "symbol": "SOL",
+      "current_price": 57.22,
+      "price_change_24h": -1.3516,
+      "volume_24h": 1725921464,
+      "high_30d": 75.124569,
+      "low_30d": 56.574524,
+      "rsi": 36.16,
+      "sma7": 58.433453,
+      "sma20": 64.115887,
+      "ema12": 60.194474,
+      "ema26": 63.748762,
+      "signal": "均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-14T09:52:50.000Z",
+        "fetched_at": "2026-12-14T17:53:12.926474+08:00"
+      }
+    },
+    {
+      "symbol": "BNB",
+      "current_price": 443.94,
+      "price_change_24h": -2.05273,
+      "volume_24h": 401624851,
+      "high_30d": 596.854409,
+      "low_30d": 424.764019,
+      "rsi": 31.81,
+      "sma7": 447.627684,
+      "sma20": 493.050218,
+      "ema12": 463.385075,
+      "ema26": 495.627193,
+      "signal": "均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-14T09:52:50.000Z",
+        "fetched_at": "2026-12-14T17:53:12.926474+08:00"
+      }
+    },
+    {
+      "symbol": "XRP",
+      "current_price": 0.775116,
+      "price_change_24h": -1.56979,
+      "volume_24h": 787855950,
+      "high_30d": 0.982885,
+      "low_30d": 0.734402,
+      "rsi": 37.79,
+      "sma7": 0.785279,
+      "sma20": 0.844768,
+      "ema12": 0.802155,
+      "ema26": 0.841935,
+      "signal": "均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-14T09:52:50.000Z",
+        "fetched_at": "2026-12-14T17:53:12.926474+08:00"
+      }
+    }
+  ],
+  "signals": {
+    "date": "2026-12-14",
+    "fear_greed": {
+      "value": 6,
+      "classification": "Extreme Fear",
+      "timestamp": "2026-12-14T00:00:00+00:00",
+      "history": [
+        {
+          "value": 6,
+          "classification": "Extreme Fear",
+          "date": "2026-12-14"
+        },
+        {
+          "value": 7,
+          "classification": "Extreme Fear",
+          "date": "2026-12-13"
+        },
+        {
+          "value": 7,
+          "classification": "Extreme Fear",
+          "date": "2026-12-12"
+        },
+        {
+          "value": 5,
+          "classification": "Extreme Fear",
+          "date": "2026-12-11"
+        },
+        {
+          "value": 5,
+          "classification": "Extreme Fear",
+          "date": "2026-12-10"
+        },
+        {
+          "value": 5,
+          "classification": "Extreme Fear",
+          "date": "2026-12-09"
+        },
+        {
+          "value": 7,
+          "classification": "Extreme Fear",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    "reddit_sentiment": {},
+    "onchain": {},
+    "data_quality": {
+      "fear_greed": {
+        "source": "Alternative.me",
+        "status": "available",
+        "observed_at": "2026-12-14T00:00:00+00:00",
+        "fetched_at": "2026-12-14T17:54:13.607321+08:00"
+      },
+      "reddit_sentiment": {
+        "source": "Reddit",
+        "status": "missing",
+        "observed_at": null,
+        "fetched_at": null
+      },
+      "onchain": {
+        "source": "CoinGecko",
+        "status": "missing",
+        "observed_at": null,
+        "fetched_at": null
+      }
+    }
+  }
+}
